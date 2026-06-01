@@ -13,7 +13,7 @@ class MyBackGround extends StatelessWidget {
           decoration:  BoxDecoration(
             gradient: LinearGradient(
               colors: [color1, Colors.black12],
-              begin: Alignment.topCenter,
+              begin: Alignment.topLeft ,
               end: Alignment.bottomCenter,
             ),
           ),
