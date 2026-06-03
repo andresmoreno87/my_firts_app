@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'my_background.dart';
+import 'paywall_screen.dart';
 
 void main() {
   runApp(
